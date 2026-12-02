@@ -69,7 +69,7 @@ export default function Home() {
         <div className="comingSoon">
           <p>MORE RESOURCES IN DEVELOPMENT</p>
           <div className="futureGrid">
-            <article><span>02</span><h3>A2L Refrigerant Charge Calculations</h3><p>Coming soon</p></article>
+            <a className="futureResource" href="/a2l"><span>02</span><h3>A2L Refrigerant Charge Calculations</h3><p>Beta version · Open calculator ↗</p></a>
             <article><span>03</span><h3>Reference Library</h3><p>Coming soon</p></article>
           </div>
         </div>
@@ -87,6 +87,7 @@ export default function Home() {
         <div className="wordmark"><img className="brandLogo" src="/or-logo.png" alt="Omar Rojas logo" /><span>HVAC Resources</span></div>
         <p>HVAC Design Engineering Resources by Omar Rojas</p>
         <a href="#top">Back to top ↑</a>
+        <p className="siteDisclaimer">The information contained herein is provided for informational purposes only for the designer of record’s evaluation. It does not constitute or imply any opinion, representation, or warranty whatsoever, including but not limited to the system design’s fitness for its intended purpose.</p>
       </footer>
     </main>
   );
